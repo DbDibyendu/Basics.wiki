@@ -40,8 +40,8 @@ target_include_directories(binary_name PUBLIC
     $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
     $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/src>)
 
-# Link to ShunyaInterfaces
-target_link_libraries(binary_name PUBLIC siCore siYaml siPeripheral siConn siCloud siIiot siDash siAlerts)
+# Link to Different libraries
+target_link_libraries(binary_name PUBLIC -lsiCore siYaml siPeripheral siConn siCloud siIiot siDash siAlerts)
 # If you have any more external libraries to link then link here 
 target_link_libraries(binary_name PUBLIC -lm )
 # ----------------------------------
@@ -55,7 +55,7 @@ target_link_libraries(binary_name PUBLIC -lm )
 # Set the CMake minimum version
 cmake_minimum_required(VERSION 3.5)
 
-project(shunyaCamera VERSION 1.1.1)
+project(Camera VERSION 1.1.1)
 
 # Find your dependencies for the project
 find_package( OpenCV REQUIRED )
